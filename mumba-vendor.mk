@@ -4665,8 +4665,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.dsp-V1-ndk \
     vendor.qti.hardware.embmsslaidl-V2-ndk \
     vendor.qti.hardware.fingerprint@1.0 \
-    vendor.qti.hardware.fm-V1-ndk_vendor \
-    vendor.qti.hardware.fm@1.0_vendor \
     vendor.qti.hardware.iop@1.0 \
     vendor.qti.hardware.iop@2.0 \
     vendor.qti.hardware.mwqemadapteraidlservice-V1-ndk \
